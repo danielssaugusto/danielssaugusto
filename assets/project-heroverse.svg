@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190">
+
+<rect width="580" height="190" rx="16" fill="#0b1422" stroke="#49aaff" stroke-width="2"/>
+<rect x="22" y="22" width="7" height="146" rx="3" fill="#49aaff"/>
+<text x="52" y="58" fill="#49aaff" font-family="monospace" font-size="25" font-weight="bold">HeroVerse Wiki</text>
+<text x="52" y="88" fill="#e5edf8" font-family="monospace" font-size="17">Projeto web e quiz</text>
+<text x="52" y="119" fill="#bdcde0" font-family="monospace" font-size="16">Conteúdo e quiz sobre o universo Man of Steel.</text>
+<text x="52" y="153" fill="#7e9ab8" font-family="monospace" font-size="15">HTML · CSS · JavaScript</text>
+
+</svg>

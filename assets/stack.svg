@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+
+<rect width="1200" height="180" rx="16" fill="#0b1422" stroke="#24527b" stroke-width="2"/>
+<text x="34" y="44" fill="#35d6e6" font-family="monospace" font-size="25" font-weight="bold">&gt; stack_em_estudo</text>
+<g font-family="monospace" font-size="18" fill="#e4edf9">
+ <rect x="30" y="66" width="265" height="78" rx="10" fill="#101f33" stroke="#23638a"/><text x="50" y="96" fill="#57c9ff">LINGUAGENS</text><text x="50" y="125">Java · Python · JavaScript</text>
+ <rect x="315" y="66" width="265" height="78" rx="10" fill="#101f33" stroke="#23638a"/><text x="335" y="96" fill="#57c9ff">BACKEND</text><text x="335" y="125">Spring · FastAPI · REST</text>
+ <rect x="600" y="66" width="265" height="78" rx="10" fill="#101f33" stroke="#23638a"/><text x="620" y="96" fill="#57c9ff">DADOS</text><text x="620" y="125">PostgreSQL · MySQL · SQL</text>
+ <rect x="885" y="66" width="285" height="78" rx="10" fill="#101f33" stroke="#23638a"/><text x="905" y="96" fill="#57c9ff">FERRAMENTAS</text><text x="905" y="125">Git · Docker · Linux</text>
+</g>
+
+</svg>

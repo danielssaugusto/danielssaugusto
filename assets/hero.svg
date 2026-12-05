@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070d18"/><stop offset="1" stop-color="#101f38"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#20d9e8"/><stop offset="1" stop-color="#3987ff"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#1c4264" stroke-width="1" opacity=".42"/></pattern>
+</defs>
+<rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+<path d="M0 218H1200" stroke="#1b6b9d" opacity=".7"/>
+<path d="M780 0L650 260M890 0L760 260M1000 0L870 260" stroke="#153d60" stroke-width="2" opacity=".65"/>
+<g fill="none" stroke="url(#accent)" stroke-width="3" opacity=".8">
+ <path d="M830 52h65v38h-65zM915 52h65v38h-65zM1000 52h65v38h-65z"/>
+ <path d="M845 68h32m-32 9h22M930 68h34m-34 9h26M1015 68h30m-30 9h20"/>
+ <path d="M835 120h235v75H835zM855 140h90m-90 13h150m-150 13h118"/>
+ <circle cx="1125" cy="52" r="23"/><path d="M1115 52h20m-10-10v20"/>
+</g>
+<g fill="#20d9e8" opacity=".85"><circle cx="790" cy="42" r="3"/><circle cx="1088" cy="218" r="4"/><circle cx="730" cy="190" r="3"/></g>
+<text x="68" y="65" fill="#66d9ef" font-family="monospace" font-size="20">$ whoami</text>
+<text x="65" y="137" fill="#f2f7ff" font-family="monospace" font-size="61" font-weight="700">Daniel Augusto</text>
+<text x="69" y="181" fill="#48b9ff" font-family="monospace" font-size="25">ENGENHARIA DE SOFTWARE · BACKEND</text>
+<text x="69" y="218" fill="#c6d5e8" font-family="monospace" font-size="17">Construindo soluções. Aprendendo continuamente. Evoluindo a cada commit.</text>
+<path d="M68 235h390" stroke="#20d9e8" stroke-width="3"/>
+
+</svg>

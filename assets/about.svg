@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+
+<rect width="1200" height="190" rx="16" fill="#0b1422" stroke="#24527b" stroke-width="2"/>
+<text x="34" y="48" fill="#35d6e6" font-family="monospace" font-size="25" font-weight="bold">&gt; sobre_mim</text>
+<text x="36" y="91" fill="#e2ebf7" font-family="monospace" font-size="19">Estudante de Engenharia de Software no Instituto INFNET.</text>
+<text x="36" y="123" fill="#c2d2e5" font-family="monospace" font-size="18">Interessado em backend, arquitetura de software, APIs e segurança de aplicações.</text>
+<text x="36" y="155" fill="#c2d2e5" font-family="monospace" font-size="18">Meu objetivo é transformar fundamentos em software útil, confiável e bem projetado.</text>
+
+</svg>

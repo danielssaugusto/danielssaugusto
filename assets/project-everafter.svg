@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190">
+
+<rect width="580" height="190" rx="16" fill="#0b1422" stroke="#f2b84b" stroke-width="2"/>
+<rect x="22" y="22" width="7" height="146" rx="3" fill="#f2b84b"/>
+<text x="52" y="58" fill="#f2b84b" font-family="monospace" font-size="25" font-weight="bold">EverAfter API</text>
+<text x="52" y="88" fill="#e5edf8" font-family="monospace" font-size="17">API para planejamento de casamento</text>
+<text x="52" y="119" fill="#bdcde0" font-family="monospace" font-size="16">Gestão de convidados, RSVP e eventos.</text>
+<text x="52" y="153" fill="#7e9ab8" font-family="monospace" font-size="15">Java · Spring Boot · REST API</text>
+
+</svg>
